@@ -54,6 +54,20 @@ SM_MAP = {
         }
     },
     "number": {
+        "opto_cfg": {
+                "chan_no": 4,
+                "com": {
+                    "get": "__NOGET__",
+                    "set": "cfgOptoEdgeCount"
+                },
+                "min_value": 0.0,
+                "max_value": 3.0,
+                "step": 1.0,
+                "icon": {
+                    "on": "mdi:settings",
+                    "off": "mdi:settings"
+                }
+        },
         "dac": {
                 "chan_no": 4,
                 "uom": "V",
